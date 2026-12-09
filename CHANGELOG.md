@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/nullplatform/services-document-db/compare/v0.3.0...v0.3.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#37](https://github.com/nullplatform/services-document-db/issues/37)) ([5069c50](https://github.com/nullplatform/services-document-db/commit/5069c503de3e59113d0c284d7c2664215f9b468a))
+
 ## [0.3.0](https://github.com/nullplatform/services-document-db/compare/v0.2.5...v0.3.0) (2026-11-23)
 
 
