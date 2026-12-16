@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/nullplatform/services-document-db/compare/v0.3.1...v0.3.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#38](https://github.com/nullplatform/services-document-db/issues/38)) ([6f3f9af](https://github.com/nullplatform/services-document-db/commit/6f3f9afb7ae418fb132917a98ba3231556ae6b73))
+
 ## [0.3.1](https://github.com/nullplatform/services-document-db/compare/v0.3.0...v0.3.1) (2026-12-09)
 
 
